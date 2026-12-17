@@ -1,0 +1,1 @@
+To extract Linze client install Part 1 and 2 and select at the same time and right click to extract with WinRaR
